@@ -1,0 +1,1380 @@
+{
+  "day": "2026-11-30",
+  "status": "Check data",
+  "flag_count": 0,
+  "polls_used": "D1: Men AP thru Nov 29 · Women AP thru Nov 29 | D2: Men NABC thru Nov 22 · Women WBCA Nov 24",
+  "warnings": [
+    "Not final (D2 men): Chaminade at Hawaii Pacific — live.",
+    "Not final (D2 women): Dallas Christian at Okla. Christian — pre."
+  ],
+  "final_counts": {
+    "d1": {
+      "men": 15,
+      "women": 25
+    },
+    "d2": {
+      "men": 15,
+      "women": 22
+    }
+  },
+  "fatal": false,
+  "unchecked": [],
+  "flags": [],
+  "games": {
+    "d1": {
+      "men": [
+        {
+          "id": "6655925",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "am-corpus-chris",
+            "name": "A&M-Corpus Christi",
+            "score": 79,
+            "conferenceSeo": "southland"
+          },
+          "away": {
+            "seo": "southwest-adventist",
+            "name": "S'western Adventist",
+            "score": 36,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6651360",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "uconn",
+            "name": "UConn",
+            "score": 103,
+            "conferenceSeo": "big-east"
+          },
+          "away": {
+            "seo": "rider",
+            "name": "Rider",
+            "score": 49,
+            "conferenceSeo": "metro"
+          }
+        },
+        {
+          "id": "6649033",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "loyola-maryland",
+            "name": "Loyola Maryland",
+            "score": 62,
+            "conferenceSeo": "patriot"
+          },
+          "away": {
+            "seo": "hartwick",
+            "name": "Hartwick",
+            "score": 54,
+            "conferenceSeo": "empire-8"
+          }
+        },
+        {
+          "id": "6649061",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "coppin-st",
+            "name": "Coppin St.",
+            "score": 106,
+            "conferenceSeo": "meac"
+          },
+          "away": {
+            "seo": "central-penn",
+            "name": "Central Penn",
+            "score": 27,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6653994",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "fdu",
+            "name": "FDU",
+            "score": 76,
+            "conferenceSeo": "nec"
+          },
+          "away": {
+            "seo": "binghamton",
+            "name": "Binghamton",
+            "score": 70,
+            "conferenceSeo": "america-east"
+          }
+        },
+        {
+          "id": "6655134",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "kennesaw-st",
+            "name": "Kennesaw St.",
+            "score": 70,
+            "conferenceSeo": "cusa"
+          },
+          "away": {
+            "seo": "florida-am",
+            "name": "Florida A&M",
+            "score": 54,
+            "conferenceSeo": "swac"
+          }
+        },
+        {
+          "id": "6651616",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "wichita-st",
+            "name": "Wichita St.",
+            "score": 97,
+            "conferenceSeo": "american"
+          },
+          "away": {
+            "seo": "southeast-mo-st",
+            "name": "Southeast Mo. St.",
+            "score": 70,
+            "conferenceSeo": "ovc"
+          }
+        },
+        {
+          "id": "6655477",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "mcneese",
+            "name": "McNeese",
+            "score": 86,
+            "conferenceSeo": "southland"
+          },
+          "away": {
+            "seo": "champion-bapt",
+            "name": "Champion Chris.",
+            "score": 64,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6648905",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "missouri-st",
+            "name": "Missouri St.",
+            "score": 61,
+            "conferenceSeo": "cusa"
+          },
+          "away": {
+            "seo": "lindenwood-mo",
+            "name": "Lindenwood",
+            "score": 84,
+            "conferenceSeo": "ovc"
+          }
+        },
+        {
+          "id": "6651990",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "south-dakota",
+            "name": "South Dakota",
+            "score": 72,
+            "conferenceSeo": "summit-league"
+          },
+          "away": {
+            "seo": "montana-st",
+            "name": "Montana St.",
+            "score": 84,
+            "conferenceSeo": "big-sky"
+          }
+        },
+        {
+          "id": "6653581",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "houston-christian",
+            "name": "Houston Christian",
+            "score": 80,
+            "conferenceSeo": "southland"
+          },
+          "away": {
+            "seo": "western-ill",
+            "name": "Western Ill.",
+            "score": 65,
+            "conferenceSeo": "ovc"
+          }
+        },
+        {
+          "id": "6654637",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "murray-st",
+            "name": "Murray St.",
+            "score": 76,
+            "conferenceSeo": "mvc"
+          },
+          "away": {
+            "seo": "washington-st",
+            "name": "Washington St.",
+            "score": 72,
+            "conferenceSeo": "pac-12"
+          }
+        },
+        {
+          "id": "6655175",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "evansville",
+            "name": "Evansville",
+            "score": 85,
+            "conferenceSeo": "mvc"
+          },
+          "away": {
+            "seo": "chicago-st",
+            "name": "Chicago St.",
+            "score": 81,
+            "conferenceSeo": "nec"
+          }
+        },
+        {
+          "id": "6656278",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "umkc",
+            "name": "Kansas City",
+            "score": 102,
+            "conferenceSeo": "summit-league"
+          },
+          "away": {
+            "seo": "peru-st",
+            "name": "Peru St.",
+            "score": 57,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6653736",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "arizona-st",
+            "name": "Arizona St.",
+            "score": 72,
+            "conferenceSeo": "big-12"
+          },
+          "away": {
+            "seo": "montana",
+            "name": "Montana",
+            "score": 57,
+            "conferenceSeo": "big-sky"
+          }
+        }
+      ],
+      "women": [
+        {
+          "id": "6645899",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "yale",
+            "name": "Yale",
+            "score": 85,
+            "conferenceSeo": "ivy-league"
+          },
+          "away": {
+            "seo": "western-conn-st",
+            "name": "WestConn",
+            "score": 34,
+            "conferenceSeo": "little-east"
+          }
+        },
+        {
+          "id": "6651789",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "winthrop",
+            "name": "Winthrop",
+            "score": 45,
+            "conferenceSeo": "big-south"
+          },
+          "away": {
+            "seo": "hampton",
+            "name": "Hampton",
+            "score": 65,
+            "conferenceSeo": "caa"
+          }
+        },
+        {
+          "id": "6645568",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "new-haven",
+            "name": "New Haven",
+            "score": 47,
+            "conferenceSeo": "nec"
+          },
+          "away": {
+            "seo": "dartmouth",
+            "name": "Dartmouth",
+            "score": 55,
+            "conferenceSeo": "ivy-league"
+          }
+        },
+        {
+          "id": "6645836",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "marshall",
+            "name": "Marshall",
+            "score": 70,
+            "conferenceSeo": "sun-belt"
+          },
+          "away": {
+            "seo": "ohio",
+            "name": "Ohio",
+            "score": 58,
+            "conferenceSeo": "mac"
+          }
+        },
+        {
+          "id": "6645910",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "american",
+            "name": "American",
+            "score": 92,
+            "conferenceSeo": "patriot"
+          },
+          "away": {
+            "seo": "washington-adventist",
+            "name": "Washington Adventist",
+            "score": 49,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6646222",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "siena",
+            "name": "Siena",
+            "score": 70,
+            "conferenceSeo": "metro"
+          },
+          "away": {
+            "seo": "cornell",
+            "name": "Cornell",
+            "score": 66,
+            "conferenceSeo": "ivy-league"
+          }
+        },
+        {
+          "id": "6646584",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "chattanooga",
+            "name": "Chattanooga",
+            "score": 85,
+            "conferenceSeo": "socon"
+          },
+          "away": {
+            "seo": "king-tn",
+            "name": "King (TN)",
+            "score": 35,
+            "conferenceSeo": "conference-carolinas"
+          }
+        },
+        {
+          "id": "6647006",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "umes",
+            "name": "UMES",
+            "score": 63,
+            "conferenceSeo": "meac"
+          },
+          "away": {
+            "seo": "mt-st-marys",
+            "name": "Mount St. Mary's",
+            "score": 68,
+            "conferenceSeo": "metro"
+          }
+        },
+        {
+          "id": "6647960",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "alabama-st",
+            "name": "Alabama St.",
+            "score": 80,
+            "conferenceSeo": "swac"
+          },
+          "away": {
+            "seo": "aub-montgomery",
+            "name": "AUM",
+            "score": 49,
+            "conferenceSeo": "gulf-south"
+          }
+        },
+        {
+          "id": "6651745",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "bryant",
+            "name": "Bryant",
+            "score": 79,
+            "conferenceSeo": "america-east"
+          },
+          "away": {
+            "seo": "american-intl",
+            "name": "American Int'l",
+            "score": 37,
+            "conferenceSeo": "ne10"
+          }
+        },
+        {
+          "id": "6660962",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "navy",
+            "name": "Navy",
+            "score": 83,
+            "conferenceSeo": "patriot"
+          },
+          "away": {
+            "seo": "old-dominion",
+            "name": "Old Dominion",
+            "score": 79,
+            "conferenceSeo": "sun-belt"
+          }
+        },
+        {
+          "id": "6645536",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "west-virginia",
+            "name": "West Virginia",
+            "score": 82,
+            "conferenceSeo": "big-12"
+          },
+          "away": {
+            "seo": "coppin-st",
+            "name": "Coppin St.",
+            "score": 30,
+            "conferenceSeo": "meac"
+          }
+        },
+        {
+          "id": "6646427",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "san-francisco",
+            "name": "San Francisco",
+            "score": 87,
+            "conferenceSeo": "wcc"
+          },
+          "away": {
+            "seo": "grand-canyon",
+            "name": "Grand Canyon",
+            "score": 73,
+            "conferenceSeo": "mountain-west"
+          }
+        },
+        {
+          "id": "6647243",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "sacred-heart",
+            "name": "Sacred Heart",
+            "score": 55,
+            "conferenceSeo": "metro"
+          },
+          "away": {
+            "seo": "holy-cross",
+            "name": "Holy Cross",
+            "score": 61,
+            "conferenceSeo": "patriot"
+          }
+        },
+        {
+          "id": "6647254",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "michigan",
+            "name": "Michigan",
+            "score": 96,
+            "conferenceSeo": "big-ten"
+          },
+          "away": {
+            "seo": "southern-ind",
+            "name": "Southern Ind.",
+            "score": 48,
+            "conferenceSeo": "ovc"
+          }
+        },
+        {
+          "id": "6651979",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "western-ill",
+            "name": "Western Ill.",
+            "score": 88,
+            "conferenceSeo": "ovc"
+          },
+          "away": {
+            "seo": "hannibal-la-grange",
+            "name": "Hannibal-La Grange",
+            "score": 45,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6660722",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "northwestern",
+            "name": "Northwestern",
+            "score": 62,
+            "conferenceSeo": "big-ten"
+          },
+          "away": {
+            "seo": "illinois-st",
+            "name": "Illinois St.",
+            "score": 61,
+            "conferenceSeo": "mvc"
+          }
+        },
+        {
+          "id": "6665461",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "prairie-view",
+            "name": "Prairie View",
+            "score": 86,
+            "conferenceSeo": "swac"
+          },
+          "away": {
+            "seo": "north-texas-dallas",
+            "name": "UNT Dallas",
+            "score": 54,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6647332",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "sam-houston-st",
+            "name": "Sam Houston",
+            "score": 73,
+            "conferenceSeo": "cusa"
+          },
+          "away": {
+            "seo": "utrgv",
+            "name": "UTRGV",
+            "score": 65,
+            "conferenceSeo": "southland"
+          }
+        },
+        {
+          "id": "6650896",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "middle-tenn",
+            "name": "Middle Tenn.",
+            "score": 84,
+            "conferenceSeo": "cusa"
+          },
+          "away": {
+            "seo": "lipscomb",
+            "name": "Lipscomb",
+            "score": 45,
+            "conferenceSeo": "asun"
+          }
+        },
+        {
+          "id": "6649947",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "tarleton-st",
+            "name": "Tarleton St.",
+            "score": 45,
+            "conferenceSeo": "uac-"
+          },
+          "away": {
+            "seo": "tex-am-commerce",
+            "name": "East Texas A&M",
+            "score": 57,
+            "conferenceSeo": "southland"
+          }
+        },
+        {
+          "id": "6666987",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "denver",
+            "name": "Denver",
+            "score": 87,
+            "conferenceSeo": "wcc"
+          },
+          "away": {
+            "seo": "colo-christian",
+            "name": "Colo. Christian",
+            "score": 46,
+            "conferenceSeo": "rmac"
+          }
+        },
+        {
+          "id": "6647090",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "long-beach-st",
+            "name": "Long Beach St.",
+            "score": 70,
+            "conferenceSeo": "big-west"
+          },
+          "away": {
+            "seo": "hope-intl",
+            "name": "Hope Int'l",
+            "score": 60,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6648871",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "utah-tech",
+            "name": "Utah Tech",
+            "score": 99,
+            "conferenceSeo": "big-sky"
+          },
+          "away": {
+            "seo": "park-az",
+            "name": "Park (AZ)",
+            "score": 59,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6649367",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "oregon-st",
+            "name": "Oregon St.",
+            "score": 65,
+            "conferenceSeo": "pac-12"
+          },
+          "away": {
+            "seo": "southern-u",
+            "name": "Southern U.",
+            "score": 57,
+            "conferenceSeo": "swac"
+          }
+        }
+      ]
+    },
+    "d2": {
+      "men": [
+        {
+          "id": "6679637",
+          "gameState": "final",
+          "currentPeriod": "FINAL - OT",
+          "home": {
+            "seo": "penn-st-hazleton",
+            "name": "Penn St.-Hazleton",
+            "score": 79,
+            "conferenceSeo": ""
+          },
+          "away": {
+            "seo": "bloomsburg",
+            "name": "Bloomsburg",
+            "score": 89,
+            "conferenceSeo": "psac"
+          }
+        },
+        {
+          "id": "6675522",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "flagler",
+            "name": "Flagler",
+            "score": 81,
+            "conferenceSeo": "peach-belt"
+          },
+          "away": {
+            "seo": "trinity-baptist",
+            "name": "Trinity Baptist",
+            "score": 54,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6674591",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "wayne-st-ne",
+            "name": "Wayne St. (NE)",
+            "score": 81,
+            "conferenceSeo": "nsic"
+          },
+          "away": {
+            "seo": "buena-vista",
+            "name": "Buena Vista",
+            "score": 49,
+            "conferenceSeo": "american-rivers"
+          }
+        },
+        {
+          "id": "6676286",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "carson-newman",
+            "name": "Carson-Newman",
+            "score": 92,
+            "conferenceSeo": "sac"
+          },
+          "away": {
+            "seo": "tenn-wesleyan",
+            "name": "Tenn. Wesleyan",
+            "score": 80,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6678615",
+          "gameState": "final",
+          "currentPeriod": "FINAL - OT",
+          "home": {
+            "seo": "bluefield-st",
+            "name": "Bluefield St.",
+            "score": 70,
+            "conferenceSeo": "ciaa"
+          },
+          "away": {
+            "seo": "tusculum",
+            "name": "Tusculum",
+            "score": 75,
+            "conferenceSeo": "sac"
+          }
+        },
+        {
+          "id": "6679026",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "tiffin",
+            "name": "Tiffin",
+            "score": 91,
+            "conferenceSeo": "g-mac"
+          },
+          "away": {
+            "seo": "ohio-christian",
+            "name": "Ohio Christian",
+            "score": 62,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6679440",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "lees-mcrae",
+            "name": "Lees-McRae",
+            "score": 136,
+            "conferenceSeo": "conference-carolinas"
+          },
+          "away": {
+            "seo": "carolina-christian",
+            "name": "Carolina Christian",
+            "score": 81,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6679612",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "erskine",
+            "name": "Erskine",
+            "score": 102,
+            "conferenceSeo": "conference-carolinas"
+          },
+          "away": {
+            "seo": "clinton",
+            "name": "Clinton",
+            "score": 96,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6662118",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "johnson-c-smith",
+            "name": "Johnson C. Smith",
+            "score": 64,
+            "conferenceSeo": "ciaa"
+          },
+          "away": {
+            "seo": "morehouse",
+            "name": "Morehouse",
+            "score": 47,
+            "conferenceSeo": "siac"
+          }
+        },
+        {
+          "id": "6679011",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "mansfield",
+            "name": "Mansfield",
+            "score": 88,
+            "conferenceSeo": "psac"
+          },
+          "away": {
+            "seo": "frostburg-st",
+            "name": "Frostburg St.",
+            "score": 83,
+            "conferenceSeo": "mec"
+          }
+        },
+        {
+          "id": "6660701",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "central-okla",
+            "name": "Central Okla.",
+            "score": 67,
+            "conferenceSeo": "mid-america-intercollegiate"
+          },
+          "away": {
+            "seo": "pittsburg-st",
+            "name": "Pittsburg St.",
+            "score": 77,
+            "conferenceSeo": "mid-america-intercollegiate"
+          }
+        },
+        {
+          "id": "6676183",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "quincy",
+            "name": "Quincy",
+            "score": 67,
+            "conferenceSeo": "glvc"
+          },
+          "away": {
+            "seo": "upper-iowa",
+            "name": "Upper Iowa",
+            "score": 63,
+            "conferenceSeo": "glvc"
+          }
+        },
+        {
+          "id": "6676435",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "southwest-baptist",
+            "name": "Southwest Baptist",
+            "score": 66,
+            "conferenceSeo": "glvc"
+          },
+          "away": {
+            "seo": "rockhurst",
+            "name": "Rockhurst",
+            "score": 74,
+            "conferenceSeo": "glvc"
+          }
+        },
+        {
+          "id": "6677033",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "maryville-mo",
+            "name": "Maryville (MO)",
+            "score": 73,
+            "conferenceSeo": "glvc"
+          },
+          "away": {
+            "seo": "lincoln-mo",
+            "name": "Lincoln (MO)",
+            "score": 79,
+            "conferenceSeo": "glvc"
+          }
+        },
+        {
+          "id": "6677189",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "william-jewell",
+            "name": "William Jewell",
+            "score": 92,
+            "conferenceSeo": "glvc"
+          },
+          "away": {
+            "seo": "drury",
+            "name": "Drury",
+            "score": 71,
+            "conferenceSeo": "glvc"
+          }
+        },
+        {
+          "id": "6665368",
+          "gameState": "live",
+          "currentPeriod": "2nd",
+          "home": {
+            "seo": "hawaii-pacific",
+            "name": "Hawaii Pacific",
+            "score": 68,
+            "conferenceSeo": "pacwest"
+          },
+          "away": {
+            "seo": "chaminade",
+            "name": "Chaminade",
+            "score": 64,
+            "conferenceSeo": "pacwest"
+          }
+        }
+      ],
+      "women": [
+        {
+          "id": "6658856",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "ferrum",
+            "name": "Ferrum",
+            "score": 60,
+            "conferenceSeo": "conference-carolinas"
+          },
+          "away": {
+            "seo": "seton-hill",
+            "name": "Seton Hill",
+            "score": 71,
+            "conferenceSeo": "psac"
+          }
+        },
+        {
+          "id": "6657915",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "carson-newman",
+            "name": "Carson-Newman",
+            "score": 79,
+            "conferenceSeo": "sac"
+          },
+          "away": {
+            "seo": "north-georgia",
+            "name": "North Georgia",
+            "score": 71,
+            "conferenceSeo": "peach-belt"
+          }
+        },
+        {
+          "id": "6679613",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "erskine",
+            "name": "Erskine",
+            "score": 76,
+            "conferenceSeo": "conference-carolinas"
+          },
+          "away": {
+            "seo": "clinton",
+            "name": "Clinton",
+            "score": 60,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6656397",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "davis-elkins",
+            "name": "Davis & Elkins",
+            "score": 59,
+            "conferenceSeo": "mec"
+          },
+          "away": {
+            "seo": "salem-intl",
+            "name": "Salem (WV)",
+            "score": 48,
+            "conferenceSeo": "dii-independent"
+          }
+        },
+        {
+          "id": "6656605",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "millersville",
+            "name": "Millersville",
+            "score": 40,
+            "conferenceSeo": "psac"
+          },
+          "away": {
+            "seo": "virginia-st",
+            "name": "Virginia St.",
+            "score": 58,
+            "conferenceSeo": "ciaa"
+          }
+        },
+        {
+          "id": "6659261",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "lock-haven",
+            "name": "Lock Haven",
+            "score": 59,
+            "conferenceSeo": "psac"
+          },
+          "away": {
+            "seo": "roberts-wesleyan",
+            "name": "Roberts Wesleyan",
+            "score": 48,
+            "conferenceSeo": "ecc"
+          }
+        },
+        {
+          "id": "6660288",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "mansfield",
+            "name": "Mansfield",
+            "score": 67,
+            "conferenceSeo": "psac"
+          },
+          "away": {
+            "seo": "frostburg-st",
+            "name": "Frostburg St.",
+            "score": 68,
+            "conferenceSeo": "mec"
+          }
+        },
+        {
+          "id": "6660305",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "dist-columbia",
+            "name": "Dist. Columbia",
+            "score": 72,
+            "conferenceSeo": "ecc"
+          },
+          "away": {
+            "seo": "virginia-union",
+            "name": "Virginia Union",
+            "score": 40,
+            "conferenceSeo": "ciaa"
+          }
+        },
+        {
+          "id": "6646584",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "chattanooga",
+            "name": "Chattanooga",
+            "score": 85,
+            "conferenceSeo": "socon"
+          },
+          "away": {
+            "seo": "king-tn",
+            "name": "King (TN)",
+            "score": 35,
+            "conferenceSeo": "conference-carolinas"
+          }
+        },
+        {
+          "id": "6647960",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "alabama-st",
+            "name": "Alabama St.",
+            "score": 80,
+            "conferenceSeo": "swac"
+          },
+          "away": {
+            "seo": "aub-montgomery",
+            "name": "AUM",
+            "score": 49,
+            "conferenceSeo": "gulf-south"
+          }
+        },
+        {
+          "id": "6651745",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "bryant",
+            "name": "Bryant",
+            "score": 79,
+            "conferenceSeo": "america-east"
+          },
+          "away": {
+            "seo": "american-intl",
+            "name": "American Int'l",
+            "score": 37,
+            "conferenceSeo": "ne10"
+          }
+        },
+        {
+          "id": "6660263",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "south-dakota-mines",
+            "name": "South Dakota Mines",
+            "score": 91,
+            "conferenceSeo": "rmac"
+          },
+          "away": {
+            "seo": "waldorf",
+            "name": "Waldorf",
+            "score": 50,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6659347",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "maryville-mo",
+            "name": "Maryville (MO)",
+            "score": 87,
+            "conferenceSeo": "glvc"
+          },
+          "away": {
+            "seo": "lincoln-mo",
+            "name": "Lincoln (MO)",
+            "score": 46,
+            "conferenceSeo": "glvc"
+          }
+        },
+        {
+          "id": "6656733",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "william-jewell",
+            "name": "William Jewell",
+            "score": 51,
+            "conferenceSeo": "glvc"
+          },
+          "away": {
+            "seo": "drury",
+            "name": "Drury",
+            "score": 111,
+            "conferenceSeo": "glvc"
+          }
+        },
+        {
+          "id": "6656958",
+          "gameState": "pre",
+          "currentPeriod": "",
+          "home": {
+            "seo": "okla-christian",
+            "name": "Okla. Christian",
+            "score": null,
+            "conferenceSeo": "lone-star"
+          },
+          "away": {
+            "seo": "dallas-christian",
+            "name": "Dallas Christian",
+            "score": null,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6657753",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "quincy",
+            "name": "Quincy",
+            "score": 85,
+            "conferenceSeo": "glvc"
+          },
+          "away": {
+            "seo": "upper-iowa",
+            "name": "Upper Iowa",
+            "score": 57,
+            "conferenceSeo": "glvc"
+          }
+        },
+        {
+          "id": "6659232",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "southwest-baptist",
+            "name": "Southwest Baptist",
+            "score": 68,
+            "conferenceSeo": "glvc"
+          },
+          "away": {
+            "seo": "rockhurst",
+            "name": "Rockhurst",
+            "score": 66,
+            "conferenceSeo": "glvc"
+          }
+        },
+        {
+          "id": "6675390",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "central-okla",
+            "name": "Central Okla.",
+            "score": 51,
+            "conferenceSeo": "mid-america-intercollegiate"
+          },
+          "away": {
+            "seo": "pittsburg-st",
+            "name": "Pittsburg St.",
+            "score": 41,
+            "conferenceSeo": "mid-america-intercollegiate"
+          }
+        },
+        {
+          "id": "6658307",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "southwest-minn-st",
+            "name": "Southwest Minn. St.",
+            "score": 87,
+            "conferenceSeo": "nsic"
+          },
+          "away": {
+            "seo": "martin-luther",
+            "name": "Martin Luther",
+            "score": 48,
+            "conferenceSeo": "umac"
+          }
+        },
+        {
+          "id": "6659790",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "ark-monticello",
+            "name": "Ark.-Monticello",
+            "score": 49,
+            "conferenceSeo": "gac"
+          },
+          "away": {
+            "seo": "harding",
+            "name": "Harding",
+            "score": 63,
+            "conferenceSeo": "gac"
+          }
+        },
+        {
+          "id": "6660023",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "jamestown",
+            "name": "Jamestown",
+            "score": 93,
+            "conferenceSeo": "nsic"
+          },
+          "away": {
+            "seo": "",
+            "name": "Bismarck St.",
+            "score": 68,
+            "conferenceSeo": ""
+          }
+        },
+        {
+          "id": "6666987",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "denver",
+            "name": "Denver",
+            "score": 87,
+            "conferenceSeo": "wcc"
+          },
+          "away": {
+            "seo": "colo-christian",
+            "name": "Colo. Christian",
+            "score": 46,
+            "conferenceSeo": "rmac"
+          }
+        },
+        {
+          "id": "6659200",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
+          "home": {
+            "seo": "cal-st-la",
+            "name": "Cal State LA",
+            "score": 87,
+            "conferenceSeo": "ccaa"
+          },
+          "away": {
+            "seo": "concordia-irvine",
+            "name": "CUI",
+            "score": 77,
+            "conferenceSeo": "pacwest"
+          }
+        }
+      ]
+    }
+  }
+}
