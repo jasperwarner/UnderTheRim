@@ -4,7 +4,6 @@
   "flag_count": 0,
   "polls_used": "D1: Men AP thru Nov 29 · Women AP thru Nov 29 | D2: Men NABC thru Nov 22 · Women WBCA Nov 24",
   "warnings": [
-    "Not final (D2 men): Chaminade at Hawaii Pacific — live.",
     "Not final (D2 women): Dallas Christian at Okla. Christian — pre."
   ],
   "final_counts": {
@@ -13,7 +12,7 @@
       "women": 25
     },
     "d2": {
-      "men": 15,
+      "men": 16,
       "women": 22
     }
   },
@@ -966,18 +965,18 @@
         },
         {
           "id": "6665368",
-          "gameState": "live",
-          "currentPeriod": "2nd",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
           "home": {
             "seo": "hawaii-pacific",
             "name": "Hawaii Pacific",
-            "score": 68,
+            "score": 71,
             "conferenceSeo": "pacwest"
           },
           "away": {
             "seo": "chaminade",
             "name": "Chaminade",
-            "score": 64,
+            "score": 72,
             "conferenceSeo": "pacwest"
           }
         }
