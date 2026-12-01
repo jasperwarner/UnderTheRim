@@ -1,0 +1,135 @@
+{
+  "gender": "men",
+  "title": "DI Men's Basketball: Associated Press",
+  "as_of": "2026-11-29",
+  "entries": [
+    {
+      "rank": 1,
+      "name": "Houston",
+      "record": "8-0"
+    },
+    {
+      "rank": 2,
+      "name": "Virginia",
+      "record": "9-0"
+    },
+    {
+      "rank": 3,
+      "name": "Florida",
+      "record": "7-1"
+    },
+    {
+      "rank": 4,
+      "name": "Illinois",
+      "record": "7-1"
+    },
+    {
+      "rank": 5,
+      "name": "Texas",
+      "record": "8-0"
+    },
+    {
+      "rank": 6,
+      "name": "Arizona",
+      "record": "7-1"
+    },
+    {
+      "rank": 7,
+      "name": "Louisville",
+      "record": "7-1"
+    },
+    {
+      "rank": 8,
+      "name": "Michigan State",
+      "record": "6-1"
+    },
+    {
+      "rank": 9,
+      "name": "Texas Tech",
+      "record": "7-1"
+    },
+    {
+      "rank": 10,
+      "name": "Kansas",
+      "record": "7-1"
+    },
+    {
+      "rank": 11,
+      "name": "Tennessee",
+      "record": "7-1"
+    },
+    {
+      "rank": 12,
+      "name": "Vanderbilt",
+      "record": "8-0"
+    },
+    {
+      "rank": 13,
+      "name": "Duke",
+      "record": "5-2"
+    },
+    {
+      "rank": 14,
+      "name": "UCLA",
+      "record": "7-1"
+    },
+    {
+      "rank": 15,
+      "name": "St. John's",
+      "record": "7-1"
+    },
+    {
+      "rank": 16,
+      "name": "UConn",
+      "record": "4-2"
+    },
+    {
+      "rank": 17,
+      "name": "LSU",
+      "record": "8-0"
+    },
+    {
+      "rank": 18,
+      "name": "Nebraska",
+      "record": "7-0"
+    },
+    {
+      "rank": 19,
+      "name": "Indiana",
+      "record": "8-0"
+    },
+    {
+      "rank": 20,
+      "name": "Miami (FL)",
+      "record": "7-2"
+    },
+    {
+      "rank": 21,
+      "name": "BYU",
+      "record": "7-1"
+    },
+    {
+      "rank": 22,
+      "name": "Southern Cal",
+      "record": "7-1"
+    },
+    {
+      "rank": 23,
+      "name": "Ole Miss",
+      "record": "6-1"
+    },
+    {
+      "rank": 24,
+      "name": "Alabama",
+      "record": "6-2"
+    },
+    {
+      "rank": 25,
+      "name": "Pittsburgh",
+      "record": "8-0"
+    }
+  ],
+  "source": "https://ncaa-api.henrygd.me/rankings/basketball-men/d1/associated-press",
+  "label": "AP thru Nov 29",
+  "division": "d1"
+}
