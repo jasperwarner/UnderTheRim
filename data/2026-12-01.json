@@ -5,6 +5,7 @@
   "polls_used": "D1: Men AP thru Nov 29 · Women AP thru Nov 29 | D2: Men NABC thru Nov 22 · Women WBCA Dec 1",
   "warnings": [
     "Division II: Men's poll couldn't be refreshed today — using the saved poll.",
+    "Division II: Women's poll couldn't be refreshed today — using the saved poll.",
     "Division II: Possible name mismatch (women): poll \"California State L.A.\" looks similar to scoreboard \"California (PA)\" (california-pa) — if they are the same school, add an alias; if not, add them to not_same in aliases.json",
     "Division II: Poll team \"Southern Connecticut State\" (women) was not found on any scoreboard this season — if it is on the scoreboard under another name, add an alias in aliases.json"
   ],
