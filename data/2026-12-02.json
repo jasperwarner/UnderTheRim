@@ -6,9 +6,6 @@
   "warnings": [
     "Division II: Men's poll couldn't be refreshed today — using the saved poll.",
     "Division II: Men poll is 10 days old.",
-    "Not final (D2 men): Caldwell at Monroe — pre.",
-    "Not final (D2 men): Georgian Court at Jefferson — pre.",
-    "Not final (D2 women): Georgian Court at Jefferson — pre.",
     "Division II: Poll team \"California State L.A.\" (women) was not found on any scoreboard this season — if it is on the scoreboard under another name, add an alias in aliases.json",
     "Division II: Possible name mismatch (women): poll \"Southern Connecticut State\" looks similar to scoreboard \"Southern Conn. St.\" (southern-conn-st) — if they are the same school, add an alias; if not, add them to not_same in aliases.json"
   ],
@@ -18,8 +15,8 @@
       "women": 73
     },
     "d2": {
-      "men": 47,
-      "women": 50
+      "men": 49,
+      "women": 51
     }
   },
   "fatal": false,
@@ -2964,18 +2961,18 @@
         },
         {
           "id": "6679091",
-          "gameState": "pre",
-          "currentPeriod": "",
+          "gameState": "final",
+          "currentPeriod": "FINAL - OT",
           "home": {
             "seo": "",
             "name": "Monroe",
-            "score": null,
+            "score": 72,
             "conferenceSeo": ""
           },
           "away": {
             "seo": "caldwell",
             "name": "Caldwell",
-            "score": null,
+            "score": 75,
             "conferenceSeo": "cacc"
           }
         },
@@ -3389,18 +3386,18 @@
         },
         {
           "id": "6662821",
-          "gameState": "pre",
-          "currentPeriod": "",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
           "home": {
             "seo": "philadelphia-u",
             "name": "Jefferson",
-            "score": null,
+            "score": 101,
             "conferenceSeo": "cacc"
           },
           "away": {
             "seo": "georgian-court",
             "name": "Georgian Court",
-            "score": null,
+            "score": 95,
             "conferenceSeo": "cacc"
           }
         },
@@ -4258,18 +4255,18 @@
         },
         {
           "id": "6658839",
-          "gameState": "pre",
-          "currentPeriod": "",
+          "gameState": "final",
+          "currentPeriod": "FINAL",
           "home": {
             "seo": "philadelphia-u",
             "name": "Jefferson",
-            "score": null,
+            "score": 72,
             "conferenceSeo": "cacc"
           },
           "away": {
             "seo": "georgian-court",
             "name": "Georgian Court",
-            "score": null,
+            "score": 58,
             "conferenceSeo": "cacc"
           }
         },
