@@ -6,6 +6,7 @@
   "warnings": [
     "Division II: Men's poll couldn't be refreshed today — using the saved poll.",
     "Division II: Men poll is 10 days old.",
+    "Division II: Women's poll couldn't be refreshed today — using the saved poll.",
     "Division II: Poll team \"California State L.A.\" (women) was not found on any scoreboard this season — if it is on the scoreboard under another name, add an alias in aliases.json",
     "Division II: Possible name mismatch (women): poll \"Southern Connecticut State\" looks similar to scoreboard \"Southern Conn. St.\" (southern-conn-st) — if they are the same school, add an alias; if not, add them to not_same in aliases.json"
   ],
